@@ -25,7 +25,7 @@ st.set_page_config(
 )
 
 # App Title
-st.title("🤖 AI Research Agent")
+st.title(" AI Research Agent")
 
 st.write("Search the web and get detailed AI-powered research answers.")
 
@@ -104,7 +104,7 @@ if st.button("Research"):
                 answer = response.choices[0].message.content
 
                 # Show Answer
-                st.subheader("📌 AI Answer")
+                st.subheader(" AI Answer")
                 st.write(answer)
 
                 # Show Sources
